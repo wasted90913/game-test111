@@ -1,0 +1,5 @@
+{
+  "name": "Game Crypto Auditor",
+  "description": "A web-based tool for auditing game network traffic, decrypting messages using a hardcoded AES key, and forging custom game payloads.",
+  "requestFramePermissions": []
+}
